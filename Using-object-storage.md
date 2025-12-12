@@ -2,6 +2,8 @@
 
 Encore supports using S3-compatible object storage for both input and output files. S3 URLs should be specified in the format `s3://<BUCKET>/<KEY>`.
 
+For details on submitting jobs with S3 inputs and outputs, see the [API and Job Submission](API-and-job-submission.md) guide and the [Input Configuration](Input-configuration.md) guide.
+
 ## Input from S3
 
 When an S3 URL is used as input, encore will create a presigned URL that is then passed to ffmpeg for reading the file. Note that presigned URLs will be shown in the logs by default. If this is not desirable, you can configure encore to use a log configuration that masks the presign query parameters (see Configuration section).

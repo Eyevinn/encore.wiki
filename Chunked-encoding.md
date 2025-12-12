@@ -1,6 +1,8 @@
 # Chunked encoding
 It is possible to do parallel chunked encoding with encore, where the input is conceptually split into 'chunks' which are transcoded in parallel. Chunked encoding is enabled for a job by setting the `segmentLength` property to a non-zero value.
 
+For details on how to submit jobs with chunked encoding, see the [API and Job Submission](API-and-job-submission.md#segmented-encoding) guide.
+
 When chunked encoding is enabled for a job, the job will be split into independent 'tasks' where each task is responsible for encoding a chunk of video and/or audio, or possibly complete audio depending on the selected audio encoding mode (see below). Each task will then be put on the encore job queue until it gets picked up by an encore instance.
 
 ## Configuring encore for chunked encoding

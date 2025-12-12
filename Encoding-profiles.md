@@ -6,6 +6,8 @@ Profiles are configuration templates that tell Encore how to transcode your medi
 
 Profiles are typically stored in YAML or JSON format and loaded when needed.
 
+For information on how to submit jobs that use these profiles, see the [API and Job Submission](API-and-job-submission.md) guide. For details on configuring inputs, see the [Input Configuration](Input-configuration.md) guide.
+
 ## Profile Structure
 
 A profile consists of:

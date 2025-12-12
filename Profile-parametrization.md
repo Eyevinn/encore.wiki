@@ -40,7 +40,9 @@ SpEL expressions have access to the entire job object and its properties:
 
 ## Using profileParams
 
-The most common way to parameterize profiles is through the `profileParams` map. When submitting a job, you can pass custom parameters that the profile can reference:
+The most common way to parameterize profiles is through the `profileParams` map. When submitting a job, you can pass custom parameters that the profile can reference.
+
+For details on submitting jobs with profile parameters, see the [API and Job Submission](API-and-job-submission.md) guide.
 
 **Job Submission (JSON):**
 ```json

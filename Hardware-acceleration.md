@@ -5,7 +5,7 @@ Hardware accelerated encoding/decoding can be used in encore if it is supported 
 To use hardware accelerated encoding, prepare an encoding profile with a `VideoEncode` where the `codec` property is set to the name of a hardware encoders, such as `hevc_nvenc`. See example profile below.
 
 ## Decoding
-To use hardware decoding, the appropriate input parameters must be specified in the encore job. See example job below.
+To use hardware decoding, the appropriate input parameters must be specified in the encore job. See example job below. For more details on input configuration, see the [Input Configuration](Input-configuration.md#hardware-decoding) guide.
 
 ## Hardware filters
 *Note: Support for hardware filters as described below was added in encore version 0.2.8-4.*
